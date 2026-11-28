@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 NikolajGitHUB
+Copyright (c) 2026 Qevyx (qevyx16)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,50 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+================================================================================
+ADDITIONAL TERMS, DISCLAIMER OF LIABILITY & INTELLECTUAL PROPERTY NOTICE
+================================================================================
+
+1. COMPLETE DISCLAIMER OF RESPONSIBILITY (QEVYX)
+By downloading, compiling, modifying, distributing, or otherwise using any part
+of this repository ("GTA-6-Port-Xbox-Series-S-to-PC"), you expressly acknowledge
+and agree that Qevyx (GitHub: qevyx16) assumes zero responsibility and bears no
+legal, financial, or technical liability whatsoever for your actions or for any
+consequences resulting from the use or misuse of this Software.
+
+All usage of the code, tools, scripts, headers, and documentation provided in
+this repository is strictly at your own sole risk. Qevyx shall not be held
+liable for any direct, indirect, incidental, consequential, or special damages,
+including but not limited to:
+  a) Hardware failure, system instability, operating system corruption, or
+     permanent loss of data;
+  b) Suspension, termination, or banning of online gaming accounts, console
+     hardware bans, or loss of digital purchases;
+  c) Any civil, criminal, or administrative claims, takedown notices, or legal
+     actions initiated by third parties.
+
+2. NO COPYRIGHTED ASSETS OR PROPRIETARY CODE INCLUDED
+This repository contains solely original, clean-room research code, wrapper
+definitions, and documentation created for interoperability and educational
+purposes. No copyrighted game binaries, textures, audio files, scripts,
+cryptographic keys, or proprietary software development kits (SDKs) belonging
+to Rockstar Games, Take-Two Interactive Software, Inc., or Microsoft Corporation
+are hosted, distributed, or linked within this repository.
+
+3. USER RESPONSIBILITY FOR LEGALLY OBTAINED FILES
+Any external game files, console dumps, or system libraries required to test
+or run experiments with this Software must be independently and legally
+obtained by the end user from hardware and software they rightfully own, in
+accordance with the applicable copyright and interoperability laws of their
+respective jurisdiction. Users are strictly prohibited from using this
+Software to facilitate software piracy or unauthorized distribution of
+copyrighted works.
+
+4. NO AFFILIATION OR ENDORSEMENT
+"Grand Theft Auto", "Grand Theft Auto VI", "RAGE", "Xbox", "Xbox Series S",
+and "DirectX" are registered trademarks or trademarks of their respective
+owners (Take-Two Interactive Software, Inc., Rockstar Games, and Microsoft
+Corporation). This project is an independent community research initiative and
+is in no way affiliated with, sponsored by, authorized by, or endorsed by any
+of the aforementioned entities.
